@@ -1,12 +1,6 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use Inertia\Inertia;
+use App\Http\Controllers\HomeController;
 
-Route::get('/', fn () => Inertia::render('Home', [
-    'titre' => 'Ruchers des Toits',
-    'miels' => [
-        ['nom' => 'Tilleul du canal', 'quartier' => '11e', 'prix' => 9.5, 'disponible' => true],
-        ['nom' => 'Châtaignier de Vincennes', 'quartier' => 'Vincennes', 'prix' => 11, 'disponible' => false],
-    ],
-]));
+Route::get('/', HomeController::class);
