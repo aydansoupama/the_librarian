@@ -3,7 +3,7 @@ import type { FormEvent } from 'react'
 type FooterLink = { label: string; href: string }
 
 const contact = [
-    { label: 'Adresse', value: '[Adresse de la librairie]' },
+    { label: 'Adresse', value: '1 Avenue du Livre, 75001 Paris' },
     {
         label: 'Horaires',
         value: [
